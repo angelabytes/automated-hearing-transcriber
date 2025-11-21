@@ -1,0 +1,13 @@
+yt-dlp>=2023.10.13
+whisperx
+torch
+torchaudio
+accelerate
+transformers
+python-dotenv
+google-cloud-storage
+tqdm
+
+#NVIDIA Libraries (Linux Only - Windows uses system CUDA, Mac uses Metal/CPU)
+nvidia-cublas-cu11; sys_platform == 'linux'
+nvidia-cudnn-cu11; sys_platform == 'linux'

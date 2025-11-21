@@ -1,0 +1,20 @@
+# Secrets
+.env
+*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data directories
+transcripts/ # As defined by TRANSCRIPT_OUTPUT_DIR in .env
+audio/ # As defined by AUDIO_DIR in .env
+
+# Virtual Environment
+.venv/
+
+# IDE / Editor specific
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
